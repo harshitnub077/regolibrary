@@ -22,7 +22,7 @@
   "ruleDependencies": [],
   "configInputs": [],
   "controlConfigInputs": [],
-  "description": "Fails when a Kagent ModelConfig or RemoteMCPServer sets spec.tls.disableVerify to true, disabling TLS certificate verification for upstream connections.",
+  "description": "Fails when a Kagent ModelConfig or RemoteMCPServer sets spec.tls.disableVerify to true, which opts out of TLS certificate verification on the resource. Whether upstream connections are actually left unverified can depend on gateway or runtime configuration.",
   "remediation": "Remove spec.tls.disableVerify or set it to false, and configure trusted TLS certificates for the upstream ModelConfig or RemoteMCPServer endpoint.",
   "ruleQuery": "armo_builtins"
 }
